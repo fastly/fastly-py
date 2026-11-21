@@ -92,6 +92,7 @@ class HistoricalApi(object):
                         "ASIA_INDIA": "asia_india",
                         "ASIA_SOUTHKOREA": "asia_southkorea",
                         "AFRICA_STD": "africa_std",
+                        "LATAM": "latam",
                         "MEXICO": "mexico",
                         "SAUDI_ARABIA": "saudi_arabia",
                         "SOUTHAMERICA_STD": "southamerica_std"
@@ -192,6 +193,7 @@ class HistoricalApi(object):
                         "ASIA_INDIA": "asia_india",
                         "ASIA_SOUTHKOREA": "asia_southkorea",
                         "AFRICA_STD": "africa_std",
+                        "LATAM": "latam",
                         "MEXICO": "mexico",
                         "SAUDI_ARABIA": "saudi_arabia",
                         "SOUTHAMERICA_STD": "southamerica_std"
@@ -288,6 +290,7 @@ class HistoricalApi(object):
                         "ASIA_INDIA": "asia_india",
                         "ASIA_SOUTHKOREA": "asia_southkorea",
                         "AFRICA_STD": "africa_std",
+                        "LATAM": "latam",
                         "MEXICO": "mexico",
                         "SAUDI_ARABIA": "saudi_arabia",
                         "SOUTHAMERICA_STD": "southamerica_std"
@@ -392,6 +395,7 @@ class HistoricalApi(object):
                         "ASIA_INDIA": "asia_india",
                         "ASIA_SOUTHKOREA": "asia_southkorea",
                         "AFRICA_STD": "africa_std",
+                        "LATAM": "latam",
                         "MEXICO": "mexico",
                         "SAUDI_ARABIA": "saudi_arabia",
                         "SOUTHAMERICA_STD": "southamerica_std"
@@ -498,6 +502,7 @@ class HistoricalApi(object):
                         "ASIA_INDIA": "asia_india",
                         "ASIA_SOUTHKOREA": "asia_southkorea",
                         "AFRICA_STD": "africa_std",
+                        "LATAM": "latam",
                         "MEXICO": "mexico",
                         "SAUDI_ARABIA": "saudi_arabia",
                         "SOUTHAMERICA_STD": "southamerica_std"
